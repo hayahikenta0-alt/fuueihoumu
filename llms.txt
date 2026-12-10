@@ -19,6 +19,7 @@
 
 ## はじめてのお客様へ
 
+- [はじめて夜のお店を開く方へ](https://fuueihoumu.com/hajimete.html): 4つの質問で必要な手続が分かる診断、よくあるお店の早見表（自分で手続した場合と依頼した場合の日数の目安）、開業までの流れ、つまずきやすい点、言葉の言い換え表
 - [風営法の基礎](https://fuueihoumu.com/kiso.html): 許可と届出の違い、業態ごとの手続
 - [場所的要件](https://fuueihoumu.com/basho.html): 福岡県の用途地域と保全対象施設からの距離
 - [許可までのスケジュール](https://fuueihoumu.com/schedule.html): 標準処理期間55日、深夜酒類は届出から10日後
