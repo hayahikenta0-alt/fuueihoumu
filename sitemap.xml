@@ -20,7 +20,13 @@
   </url>
   <url>
     <loc>https://fuueihoumu.com/fuzoku.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fuueihoumu.com/amusement.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,4 +92,5 @@
   </url>
 <url><loc>https://fuueihoumu.com/about.html</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://fuueihoumu.com/hajimete.html</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://fuueihoumu.com/meibo.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
